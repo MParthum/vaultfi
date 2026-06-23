@@ -1,0 +1,437 @@
+Screen {
+    background: #0a0e14;
+    color: #b3b1ad;
+}
+
+Header {
+    background: #0a0e14;
+    color: #39bae6;
+    border-bottom: solid #1f2430;
+    text-style: bold;
+}
+
+Footer {
+    background: #0a0e14;
+    color: #5c6773;
+    border-top: solid #1f2430;
+}
+
+#sidebar {
+    width: 22;
+    background: #0d1017;
+    border-right: solid #1f2430;
+    padding: 1 0;
+}
+
+.nav-item {
+    padding: 0 1;
+    margin: 0 0 1 0;
+    color: #5c6773;
+}
+
+.nav-item:hover {
+    background: #131721;
+    color: #39bae6;
+}
+
+.nav-item.-active {
+    background: #131721;
+    color: #ffb454;
+    text-style: bold;
+}
+
+#main-layout {
+    height: 1fr;
+}
+
+#content {
+    layout: vertical;
+    padding: 1 2;
+    height: 1fr;
+    overflow: hidden;
+}
+
+TransactionsPanel,
+BudgetsPanel,
+AccountsPanel,
+DashboardPanel,
+SyncPanel {
+    height: 1fr;
+}
+
+BudgetsPanel {
+    height: 1fr;
+}
+
+#budgets-scroll {
+    height: 1fr;
+    min-height: 10;
+    scrollbar-background: #0d1017;
+    scrollbar-color: #39bae6;
+}
+
+#budget-list {
+    height: auto;
+}
+
+.stat-card {
+    height: 8;
+    width: 1fr;
+    background: #131721;
+    border: solid #1f2430;
+    padding: 1 2;
+    margin: 0 1 1 0;
+}
+
+.stat-card-assets {
+    border-left: solid #7fd962;
+}
+
+.stat-card-liabilities {
+    border-left: solid #ff8b5e;
+}
+
+.stat-card-networth {
+    border-left: solid #39bae6;
+}
+
+.dash-header {
+    color: #39bae6;
+    text-style: bold;
+    margin-bottom: 1;
+    height: auto;
+}
+
+.dash-stats {
+    height: auto;
+    margin-bottom: 1;
+}
+
+.dash-insights {
+    background: #131721;
+    border: solid #1f2430;
+    padding: 1 2;
+    margin-bottom: 1;
+    height: auto;
+}
+
+#recent-txns {
+    height: 1fr;
+    min-height: 10;
+}
+
+.budget-summary {
+    background: #131721;
+    border: solid #1f2430;
+    padding: 1 2;
+    margin-bottom: 1;
+    height: auto;
+}
+
+.stat-label {
+    color: #5c6773;
+    text-style: bold;
+}
+
+.stat-value {
+    color: #7fd962;
+    text-style: bold;
+    margin-top: 1;
+}
+
+.stat-value.negative {
+    color: #ff8b5e;
+}
+
+.stat-value.neutral {
+    color: #39bae6;
+}
+
+.section-title {
+    color: #39bae6;
+    text-style: bold;
+    margin: 1 0;
+}
+
+DataTable {
+    background: #0d1017;
+    border: solid #1f2430;
+}
+
+#txn-filters {
+    height: auto;
+    background: #131721;
+    border: solid #1f2430;
+    padding: 1 2;
+    margin-bottom: 1;
+}
+
+.txn-toolbar-label {
+    color: #5c6773;
+    text-style: bold;
+    height: 1;
+    margin: 0 0 0 0;
+}
+
+#txn-filters > .txn-toolbar-label {
+    margin-top: 1;
+}
+
+#txn-filters > .txn-toolbar-label:first-child {
+    margin-top: 0;
+}
+
+#txn-search {
+    width: 1fr;
+    margin: 0 0 0 0;
+}
+
+.txn-filter-row {
+    height: auto;
+    margin-top: 0;
+}
+
+.txn-filter-row Select {
+    height: auto;
+    width: 1fr;
+    margin: 0 1 0 0;
+}
+
+.txn-filter-row Select:last-child {
+    margin-right: 0;
+}
+
+.txn-sort-row {
+    height: auto;
+    margin-top: 1;
+    align: left middle;
+}
+
+.txn-sort-row Select {
+    height: auto;
+}
+
+.txn-sort-row .txn-toolbar-label {
+    width: auto;
+    margin: 0 1 0 0;
+    padding-top: 1;
+}
+
+#txn-sort {
+    width: 1fr;
+    max-width: 24;
+    margin: 0 1 0 0;
+}
+
+#txn-sort-dir {
+    width: 1fr;
+    max-width: 24;
+    margin: 0 1 0 0;
+}
+
+.txn-toolbar-spacer {
+    width: 1fr;
+}
+
+#txn-clear-filters {
+    width: auto;
+    min-width: 16;
+    margin: 0 0 0 0;
+}
+
+#txn-summary {
+    color: #5c6773;
+    height: 1;
+    margin-bottom: 1;
+}
+
+#txn-mapping-bar {
+    height: auto;
+    margin-top: 1;
+}
+
+#txn-mapping-bar Select {
+    height: auto;
+    width: 1fr;
+    margin: 0 1 0 0;
+}
+
+#transactions-table {
+    height: 1fr;
+    min-height: 10;
+}
+
+#accounts-toolbar {
+    height: auto;
+    margin: 1 0;
+}
+
+#add-acct-form {
+    margin-top: 1;
+    padding: 1 0;
+    border-top: solid #1f2430;
+}
+
+DataTable > .datatable--header {
+    background: #131721;
+    color: #ffb454;
+    text-style: bold;
+}
+
+DataTable > .datatable--cursor {
+    background: #1f2430;
+    color: #39bae6;
+}
+
+.progress-bar {
+    height: 1;
+    background: #1f2430;
+    margin: 1 0;
+}
+
+.progress-fill {
+    height: 1;
+    background: #7fd962;
+}
+
+.progress-fill.warning {
+    background: #ffb454;
+}
+
+.progress-fill.danger {
+    background: #ff8b5e;
+}
+
+.budget-row {
+    height: auto;
+    padding: 1 0;
+    border-bottom: solid #1f2430;
+}
+
+.budget-rules-hint {
+    color: #5c6773;
+    margin-bottom: 1;
+    height: auto;
+}
+
+#budget-rules-table {
+    height: auto;
+    max-height: 14;
+    min-height: 5;
+}
+
+#budgets-toolbar {
+    height: auto;
+    margin-bottom: 1;
+}
+
+#budget-rules-toolbar {
+    height: auto;
+    margin: 1 0;
+}
+
+#add-budget-form {
+    margin-top: 1;
+    padding: 1 0;
+    border-top: solid #1f2430;
+}
+
+#budget-rule-form {
+    margin-top: 1;
+    padding: 1 0;
+    border-top: solid #1f2430;
+}
+
+Checkbox {
+    margin: 0 0 1 0;
+    color: #b3b1ad;
+}
+
+Input, Select {
+    background: #131721;
+    border: solid #1f2430;
+    color: #b3b1ad;
+    margin: 0 0 1 0;
+}
+
+Input:focus, Select:focus {
+    border: solid #39bae6;
+}
+
+Button {
+    background: #131721;
+    border: solid #39bae6;
+    color: #39bae6;
+    margin: 1 1 0 0;
+}
+
+Button:hover {
+    background: #1f2430;
+    color: #ffb454;
+    border: solid #ffb454;
+}
+
+Button.-primary {
+    background: #39bae6;
+    color: #0a0e14;
+    text-style: bold;
+}
+
+Button.-primary:hover {
+    background: #ffb454;
+    border: solid #ffb454;
+}
+
+Button.-danger {
+    border: solid #ff8b5e;
+    color: #ff8b5e;
+}
+
+#auth-panel {
+    align: center middle;
+    width: 64;
+    height: auto;
+    background: #131721;
+    border: solid #1f2430;
+    padding: 2 3;
+}
+
+#demo-mode {
+    margin-top: 0;
+}
+
+.auth-hint {
+    color: #5c6773;
+    height: auto;
+    margin: 0 0 1 0;
+}
+
+#auth-title {
+    text-align: center;
+    color: #39bae6;
+    text-style: bold;
+    margin-bottom: 1;
+}
+
+#auth-subtitle {
+    text-align: center;
+    color: #5c6773;
+    margin-bottom: 2;
+}
+
+.status-ok {
+    color: #7fd962;
+}
+
+.status-warn {
+    color: #ffb454;
+}
+
+.status-error {
+    color: #ff8b5e;
+}
+
+#plaid-hint {
+    color: #5c6773;
+    margin-top: 1;
+}
